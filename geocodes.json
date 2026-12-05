@@ -3632,6 +3632,11 @@
     "lon" : 23.611288,
     "precision" : "exact"
   },
+  "str. Artelor 54" : {
+    "lat" : 46.772502,
+    "lon" : 23.615523,
+    "precision" : "exact"
+  },
   "str. Arțarului nr. 36" : {
     "lat" : 46.751135,
     "lon" : 23.610711,
@@ -5646,6 +5651,11 @@
     "lon" : 23.617431,
     "precision" : "exact"
   },
+  "str. Lutoasă" : {
+    "lat" : 46.76701,
+    "lon" : 23.599948,
+    "precision" : "street"
+  },
   "str. Lăcătușului nr. 1A" : {
     "lat" : 46.779714,
     "lon" : 23.579797,
@@ -6491,6 +6501,11 @@
     "lon" : 23.56792,
     "precision" : "street"
   },
+  "str. Sanatoriului nr. 68" : {
+    "lat" : 46.791554,
+    "lon" : 23.576475,
+    "precision" : "street"
+  },
   "str. Sanatorului nr. 68" : null,
   "str. Sanatorului, nr 34" : null,
   "str. Sarmisegetuza nr. 11-13" : {
@@ -7136,6 +7151,11 @@
     "lon" : 23.584019,
     "precision" : "exact"
   },
+  "str. Vasile Alecsandri nr. 4" : {
+    "lat" : 46.768574,
+    "lon" : 23.584019,
+    "precision" : "exact"
+  },
   "str. Vasile Cârlova nr. 1.1A" : {
     "lat" : 46.779585,
     "lon" : 23.565423,
@@ -7300,6 +7320,11 @@
     "lon" : 23.646163,
     "precision" : "street"
   },
+  "str. Voroneț – est" : {
+    "lat" : 46.800036,
+    "lon" : 23.646163,
+    "precision" : "street"
+  },
   "str. Vrancea nr. 13A" : {
     "lat" : 46.788967,
     "lon" : 23.58872,
@@ -7459,6 +7484,11 @@
   },
   "zona Centura ocolitoare – sud" : null,
   "zona Centurii ocolitoare Cluj N-E" : null,
+  "zona Cheile Baciului – nord" : {
+    "lat" : 46.780352,
+    "lon" : 23.520108,
+    "precision" : "area"
+  },
   "zona Colonia Sopor" : {
     "lat" : 46.741424,
     "lon" : 23.661426,
