@@ -61,6 +61,11 @@
     "lon" : 23.573494,
     "precision" : "exact"
   },
+  "Aleea Stadionului – sud" : {
+    "lat" : 46.766862,
+    "lon" : 23.571486,
+    "precision" : "street"
+  },
   "Aleea Teius" : {
     "lat" : 46.750633,
     "lon" : 23.648963,
@@ -695,6 +700,11 @@
     "precision" : "area"
   },
   "Colonia Făget" : {
+    "lat" : 46.73445,
+    "lon" : 23.592116,
+    "precision" : "area"
+  },
+  "Colonia Făget nr. 18k" : {
     "lat" : 46.73445,
     "lon" : 23.592116,
     "precision" : "area"
@@ -4035,6 +4045,11 @@
     "lon" : 23.597565,
     "precision" : "street"
   },
+  "str. Bună ziua – latura sudică" : {
+    "lat" : 46.74722,
+    "lon" : 23.593791,
+    "precision" : "street"
+  },
   "str. Bună ziua – sud" : {
     "lat" : 46.748121,
     "lon" : 23.597565,
@@ -4112,6 +4127,11 @@
     "precision" : "street"
   },
   "str. Callatis nr. 23" : {
+    "lat" : 46.783122,
+    "lon" : 23.592547,
+    "precision" : "street"
+  },
+  "str. Callatis nr.15-17-19" : {
     "lat" : 46.783122,
     "lon" : 23.592547,
     "precision" : "street"
@@ -4279,6 +4299,11 @@
     "lon" : 23.54801,
     "precision" : "street"
   },
+  "str. Ciocanului nr. 7" : {
+    "lat" : 46.786532,
+    "lon" : 23.652163,
+    "precision" : "exact"
+  },
   "str. Ciocârliei nr. 2" : {
     "lat" : 46.779228,
     "lon" : 23.609707,
@@ -4434,6 +4459,11 @@
   "str. Corneliu Coposu nr. 34" : {
     "lat" : 46.787514,
     "lon" : 23.576343,
+    "precision" : "exact"
+  },
+  "str. Corneliu Coposu nr. 46" : {
+    "lat" : 46.787121,
+    "lon" : 23.574872,
     "precision" : "exact"
   },
   "str. Corneliu Coposu nr. 58" : {
@@ -4898,6 +4928,7 @@
     "lon" : 23.565904,
     "precision" : "exact"
   },
+  "str. Erenest Hemingway – sud" : null,
   "str. Erkel Ferenc fn" : {
     "lat" : 46.749665,
     "lon" : 23.598169,
@@ -5064,6 +5095,7 @@
     "lon" : 23.610255,
     "precision" : "exact"
   },
+  "str. Fagului-str. Romul Ladea" : null,
   "str. Fanatelor nr. 7-11" : {
     "lat" : 46.799529,
     "lon" : 23.608611,
@@ -6176,6 +6208,11 @@
     "lon" : 23.598607,
     "precision" : "exact"
   },
+  "str. Paris nr. 51-53-55" : {
+    "lat" : 46.779278,
+    "lon" : 23.598585,
+    "precision" : "exact"
+  },
   "str. Paris nr. 70-74" : {
     "lat" : 46.781074,
     "lon" : 23.599641,
@@ -6325,6 +6362,11 @@
   "str. Progresului nr. 32-34" : {
     "lat" : 46.776629,
     "lon" : 23.618415,
+    "precision" : "exact"
+  },
+  "str. Progresului nr. 36-38" : {
+    "lat" : 46.776355,
+    "lon" : 23.618513,
     "precision" : "exact"
   },
   "str. Pârâului, nr. 9" : {
@@ -6533,6 +6575,11 @@
     "lon" : 23.610423,
     "precision" : "street"
   },
+  "str. Septimiu Albini nr. 123" : {
+    "lat" : 46.762288,
+    "lon" : 23.613823,
+    "precision" : "exact"
+  },
   "str. Septimiu Albini nr. 55" : {
     "lat" : 46.767218,
     "lon" : 23.609853,
@@ -6582,6 +6629,11 @@
     "lat" : 46.757901,
     "lon" : 23.579757,
     "precision" : "exact"
+  },
+  "str. Silvaniei – vest" : {
+    "lat" : 46.798759,
+    "lon" : 23.638448,
+    "precision" : "street"
   },
   "str. Simeria – nord" : {
     "lat" : 46.798659,
